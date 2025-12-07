@@ -1,0 +1,19 @@
+========= EXIF FORENSIC REPORT =========
+File: DSCN0010.jpg
+
+Camera Make: NIKON
+Camera Model: COOLPIX P6000
+Timestamp: 2008:11:01 21:15:07
+Width: 640
+Height: 480
+Original Timestamp: 2008:10:22 16:28:39
+ISO: 64
+Aperture: f/5.9
+Exposure Time: 1/75s
+Focal Length: 24 mm
+
+--- GPS DATA ---
+Latitude: 43.46744833333334
+Longitude: 11.885126666663888
+
+--- FORENSIC FLAGS ---
